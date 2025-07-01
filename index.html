@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starbucks BK</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <h2>Starbucks BK</h2>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <button onclick="showPopup('loginPopup')">Sign In</button>
+    <button onclick="showPopup('signupPopup')">Sign Up</button>
+
+    <div id="hero" class="section hero">
+      <center>
+        <h1 class="hero-heading">Welcome to Starbucks BK</h1>
+        <p>Enjoy the rich taste of coffee with a perfect ambiance!</p>
+        <img src="photo.jpg.jpg" alt="Coffee" style="width: 400px; height: auto;">
+      </center>
+    </div>
+
+    <div id="about" class="section">
+      <h2>About</h2>
+      <p>
+        Our story begins in 1971 along the cobblestone streets of Seattle’s Pike Place Market...
+        <!-- trimmed for brevity, keep your full content -->
+      </p>
+    </div>
+
+    <div id="location" class="section">
+      <h2>Location</h2>
+      <p>📍 Starbucks BK, Anna Nagar, Chennai</p>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=..."
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+    <div id="contact" class="section">
+      <h2>Contact</h2>
+      <p>📞 Phone: 6381819227</p>
+      <p>📧 Email: milkybalki@gmail.com</p>
+      <p>🕒 Hours: Mon–Sat: 9am–9pm</p>
+    </div>
+
+    <div id="feedback" class="section">
+      <h2>Feedback</h2>
+      <form>
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" required /><br /><br />
+        <label for="message">Your Feedback:</label><br />
+        <textarea id="message" rows="4" required></textarea><br /><br />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Login Popup -->
+  <div id="loginPopup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('loginPopup')">&times;</span>
+      <h2>Login</h2>
+      <input type="text" placeholder="Username" required />
+      <input type="password" placeholder="Password" required />
+      <button>Login</button>
+    </div>
+  </div>
+
+  <!-- Signup Popup -->
+  <div id="signupPopup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('signupPopup')">&times;</span>
+      <h2>Signup</h2>
+      <input type="text" placeholder="Username" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <button>Signup</button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function showPopup(id) {
+      document.getElementById(id).style.display = "block";
+    }
+
+    function closePopup(id) {
+      document.getElementById(id).style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
